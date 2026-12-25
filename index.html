@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nossas Cores do Ano ♡</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💞</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts-bg" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="hero">
+      <span class="eyebrow">um ano de encontros</span>
+      <h1>Nossas <em>Cores</em> do Ano</h1>
+      <p class="subtitle">
+        Doze meses, doze cores. Aperte o botão e deixe o destino escolher
+        a cor da roupa de cada encontro nosso. ♡
+      </p>
+      <button id="draw" class="btn">
+        <span class="btn-heart">♥</span>
+        <span class="btn-label">Sortear nossas cores</span>
+      </button>
+    </header>
+
+    <section id="months" class="grid" aria-live="polite"></section>
+
+    <footer class="footer">
+      feito com <span class="beat">♥</span> para nós dois
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
